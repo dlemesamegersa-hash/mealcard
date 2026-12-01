@@ -1,0 +1,30 @@
+/config/local.php
+/vendor/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+/config/local.php
+
+# Dependencies
+/vendor/
+node_modules/
+
+# Private student data
+/data/*.csv
+
+# Database backups and exports
+
+# Postman local data
+.postman/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
