@@ -28,3 +28,9 @@ node_modules/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Never publish the insecure admin creation script
+/admin#/worker/api/assets/config/create_admin.php
+
+# Never publish the password reset utility
+/bin/reset_user_password.php
