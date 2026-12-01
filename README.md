@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Oda Bultum University Meal Attendance API
 
 This Stage 2 backend provides the MySQL schema, a small PHP REST API, and CLI tools for importing students and provisioning accounts, devices, and QR meal cards. It is an API foundation; the administration website and Android application are not included yet.
@@ -143,6 +142,4 @@ Expected outcomes: first valid scan returns `status: recorded`; exact retry retu
 - Keep PHP error display disabled on a shared server; unexpected server errors are logged and returned without stack traces.
 - Protect backups and imported student data. The `data/sample_students.csv` entry is synthetic.
 - This initial schema has no web administration UI or reporting endpoints. Those are subsequent development work.
-=======
 # mealcard
->>>>>>> 865678efd26f98f602ff3ac30ef065c8e0e601a9
